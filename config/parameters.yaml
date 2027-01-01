@@ -1,0 +1,23 @@
+# Defaults of the Chloride Profile Fitter.
+#
+# IMPORTANT: every value here is a STARTING VALUE chosen so that the examples run.
+# None of them is taken from a standard or a specification. Confirm or replace each
+# one for your own concrete, test method and project before relying on a result.
+# Chloride contents must all be on the same basis as the profile (% by mass of
+# concrete, or % by mass of binder).
+
+# --- Fitting ---
+background_chloride_pct: 0.02   # initial chloride content Ci, used only when the profile
+                                # file and the command line give none. Measure it on
+                                # unexposed concrete of the same mix where possible.
+drop_first_layer: true          # leave the outermost layer out of the fit, as the test
+                                # methods do. Override with --first-layer keep.
+warn_below_points: 6            # print a warning when fewer points than this are fitted
+
+# --- Projection (used by the examples; not a recommendation) ---
+chloride_threshold_pct: 0.05    # chloride content at the steel taken as the start of
+                                # corrosion. Same value as the companion Coastal
+                                # Service-Life Estimator uses (% by mass of concrete);
+                                # the user must justify the value and the basis.
+projection_ages_years: [10, 25, 50, 75]   # ages at which chloride at the cover is reported
+exposure_start_age_days: 0      # age of the concrete when chloride exposure began
